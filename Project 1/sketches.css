@@ -1,0 +1,56 @@
+body{
+    background-color: #737373;
+}
+
+.navbar-brand,
+.navbar-brand:hover,
+.navbar-brand:focus{
+
+    font-family: 'Stalinist One';
+    font-style: normal;
+    font-weight: 400;
+    font-size: clamp(1rem, 4vw, 3rem);
+    line-height: 1.2;
+    white-space: nowrap;
+    color: #ffffff;
+}
+
+.navbar{
+    background-color:#000000;
+}   
+
+.navbar-toggler {
+    border: none;
+    color:#ffffff;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+#offcanvasNavbar {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Stalinist One';
+    font-style: normal;
+}
+
+#offcanvasNavbar .nav-link,
+#offcanvasNavbar .offcanvas-title {
+    color: #fff;
+    font-family: 'Stalinist One';
+    font-style: normal;
+}
+
+#offcanvasNavbar .btn-close {
+    filter: invert(1);
+}
+
+main,
+h3 {
+    font-family: 'Stalinist One';
+    font-style: normal;
+    white-space: nowrap;
+    color: #ffffff;
+    text-align: center;
+}
