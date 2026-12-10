@@ -2,6 +2,11 @@ body {
     background-color: #393939;
 }
 
+body main h6 {
+    color: #ffffff;
+    font-family: 'Stalinist One', cursive;
+}
+
 .navbar-brand,
 .navbar-brand:hover,
 .navbar-brand:focus {
