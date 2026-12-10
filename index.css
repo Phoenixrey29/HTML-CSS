@@ -1,12 +1,11 @@
-body{
-    background-color: #737373;
+body {
+    background-color: #393939;
 }
 
 .navbar-brand,
 .navbar-brand:hover,
-.navbar-brand:focus{
-
-    font-family: 'Stalinist One';
+.navbar-brand:focus {
+    font-family: 'Stalinist One', cursive;
     font-style: normal;
     font-weight: 400;
     font-size: clamp(1rem, 4vw, 3rem);
@@ -15,35 +14,50 @@ body{
     color: #ffffff;
 }
 
-.navbar{
-    background-color:#000000;
+.navbar {
+    background-color: #000000;
 }   
 
 .navbar-toggler {
     border: none;
-    color:#ffffff;
+    color: #ffffff;
 }
 
 .navbar-toggler-icon {
     filter: invert(1);
 }
 
-#offcanvasNavbar {
-    background-color: #000;
-    color: #fff;
-    font-family: 'Stalinist One';
-    font-style: normal;
+#offcanvasPhone,
+#offcanvasPhone .offcanvas-header,
+#offcanvasPhone .offcanvas-body,
+#offcanvasPC,
+#offcanvasPC .offcanvas-header,
+#offcanvasPC .offcanvas-body,
+.offcanvas,
+.offcanvas-end,
+.offcanvas-top {
+    --bs-offcanvas-bg: #000000 !important;
+    --bs-offcanvas-color: #ffffff !important;
+    background-color: #000000 !important;
+    color: #ffffff !important;
+    font-family: 'Stalinist One', cursive !important;
+    font-style: normal !important;
 }
 
-#offcanvasNavbar .nav-link,
-#offcanvasNavbar .offcanvas-title {
-    color: #fff;
-    font-family: 'Stalinist One';
-    font-style: normal;
+.offcanvas .nav-link,
+.offcanvas .offcanvas-title {
+    color: #ffffff !important;
+    font-family: 'Stalinist One', cursive !important;
+    font-style: normal !important;
 }
 
-#offcanvasNavbar .btn-close {
-    filter: invert(1);
+.offcanvas .btn-close {
+    filter: invert(1) !important;
+}
+
+#offcanvasPC.offcanvas-top {
+    height: auto;
+    padding-bottom: 1rem;
 }
 
 .carousel-control-prev,
@@ -54,18 +68,8 @@ body{
     height: auto;
 }
 
-.carousel-caption-1 {
-    color: #fff;
-    font-family: 'Stalinist One', cursive;
-    text-align: center;
-}
-
-.carousel-caption-2 {
-    color: #fff;
-    font-family: 'Stalinist One', cursive;
-    text-align: center;
-}
-
+.carousel-caption-1,
+.carousel-caption-2,
 .carousel-caption-3 {
     color: #fff;
     font-family: 'Stalinist One', cursive;
